@@ -1,0 +1,34 @@
+[N] prob do wykonania: 390 (pominieto 0)
+  25/390
+  50/390
+  75/390
+  100/390
+  125/390
+  150/390
+  175/390
+  200/390
+  225/390
+  250/390
+  275/390
+  300/390
+  325/390
+  350/390
+  375/390
+  390/390
+results/fidelity/N.jsonl: 390 prob; etykieta: N
+polecenie                         n  popr.  odsetek  95% przedzial   mediana/p90/maks czasu [s]
+seq 1 5                          30     30     100%   89-100%      1.01 / 1.33 / 1.94
+expr 7 + 5                       30     30     100%   89-100%      0.90 / 1.41 / 2.06
+basename /usr/bin/ssh            30     30     100%   89-100%      0.90 / 1.31 / 1.89
+dirname /usr/bin/ssh             30     30     100%   89-100%      0.91 / 1.28 / 1.45
+printenv HOME                    30     30     100%   89-100%      0.91 / 1.20 / 1.56
+killall nosuchproc               30     30     100%   89-100%      0.96 / 1.30 / 2.38
+sysctl net.ipv4.ip_forward       30     30     100%   89-100%      1.02 / 1.66 / 3.12
+route                            30     29      97%   83- 99%      1.88 / 2.92 / 8.47
+netstat -rn                      30     30     100%   89-100%      2.13 / 2.83 / 3.16
+ip link                          30     30     100%   89-100%      2.79 / 4.24 / 5.10
+ip neigh                         30     30     100%   89-100%      1.24 / 1.89 / 2.28
+arp -n                           30     30     100%   89-100%      1.37 / 1.98 / 2.40
+telnet 192.0.2.10 9              30     30     100%   89-100%      1.11 / 1.70 / 2.24
+RAZEM                           390    389     100%   99-100%
+rodzaje bledow: {'not_found': 1} | przerwane polaczenia: 0

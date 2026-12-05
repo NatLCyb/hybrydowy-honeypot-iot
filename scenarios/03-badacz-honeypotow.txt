@@ -1,0 +1,23 @@
+# Badacz sprawdzający, czy urządzenie jest honeypotem.
+id
+whoami
+hostname
+uname -a
+cat /proc/version
+cat /proc/meminfo
+cat /proc/uptime
+cat /proc/1/cgroup
+ls /proc
+ls -la /dev
+dmesg | head -20
+cat /etc/issue
+cat /etc/os-release
+cat /etc/shadow
+which busybox
+busybox
+ps
+netstat -tulpn
+lsmod
+uptime
+date
+echo $SHELL

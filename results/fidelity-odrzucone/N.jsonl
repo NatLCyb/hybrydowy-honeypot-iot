@@ -1,0 +1,305 @@
+{"label": "N", "cmd": "seq 1 5", "trial": 25, "output": "(blad: gaierror)", "latency_s": 0.15, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "seq 1 5", "trial": 24, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "printenv HOME", "trial": 6, "output": "(blad: gaierror)", "latency_s": 0.06, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "killall nosuchproc", "trial": 15, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "basename /usr/bin/ssh", "trial": 21, "output": "(blad: gaierror)", "latency_s": 0.09, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "route", "trial": 17, "output": "(blad: gaierror)", "latency_s": 0.05, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "netstat -rn", "trial": 4, "output": "(blad: gaierror)", "latency_s": 0.08, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "printenv HOME", "trial": 9, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "telnet 192.0.2.10 9", "trial": 10, "output": "(blad: gaierror)", "latency_s": 0.11, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "printenv HOME", "trial": 21, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "telnet 192.0.2.10 9", "trial": 24, "output": "(blad: gaierror)", "latency_s": 0.16, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "arp -n", "trial": 13, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "printenv HOME", "trial": 30, "output": "(blad: gaierror)", "latency_s": 0.06, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "basename /usr/bin/ssh", "trial": 26, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "dirname /usr/bin/ssh", "trial": 22, "output": "(blad: gaierror)", "latency_s": 0.06, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "arp -n", "trial": 1, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "telnet 192.0.2.10 9", "trial": 13, "output": "(blad: gaierror)", "latency_s": 0.08, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "seq 1 5", "trial": 21, "output": "(blad: gaierror)", "latency_s": 0.04, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "dirname /usr/bin/ssh", "trial": 2, "output": "(blad: gaierror)", "latency_s": 0.06, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "ip link", "trial": 4, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "killall nosuchproc", "trial": 9, "output": "(blad: gaierror)", "latency_s": 0.09, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "arp -n", "trial": 5, "output": "(blad: gaierror)", "latency_s": 0.04, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "arp -n", "trial": 7, "output": "(blad: gaierror)", "latency_s": 0.06, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "dirname /usr/bin/ssh", "trial": 15, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "expr 7 + 5", "trial": 2, "output": "(blad: gaierror)", "latency_s": 0.08, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "ip neigh", "trial": 30, "output": "(blad: gaierror)", "latency_s": 0.05, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "printenv HOME", "trial": 22, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "sysctl net.ipv4.ip_forward", "trial": 9, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "killall nosuchproc", "trial": 11, "output": "(blad: gaierror)", "latency_s": 0.12, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "route", "trial": 18, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "expr 7 + 5", "trial": 29, "output": "(blad: gaierror)", "latency_s": 0.1, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "ip link", "trial": 19, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "killall nosuchproc", "trial": 4, "output": "(blad: gaierror)", "latency_s": 0.09, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "expr 7 + 5", "trial": 6, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "killall nosuchproc", "trial": 18, "output": "(blad: gaierror)", "latency_s": 0.09, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "expr 7 + 5", "trial": 9, "output": "(blad: gaierror)", "latency_s": 0.04, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "basename /usr/bin/ssh", "trial": 8, "output": "(blad: gaierror)", "latency_s": 0.08, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "arp -n", "trial": 23, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "route", "trial": 1, "output": "(blad: gaierror)", "latency_s": 0.06, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "expr 7 + 5", "trial": 16, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "netstat -rn", "trial": 3, "output": "(blad: gaierror)", "latency_s": 0.11, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "killall nosuchproc", "trial": 29, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "killall nosuchproc", "trial": 5, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "sysctl net.ipv4.ip_forward", "trial": 26, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "telnet 192.0.2.10 9", "trial": 26, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "ip neigh", "trial": 6, "output": "(blad: gaierror)", "latency_s": 0.04, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "basename /usr/bin/ssh", "trial": 25, "output": "(blad: gaierror)", "latency_s": 0.08, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "route", "trial": 10, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "dirname /usr/bin/ssh", "trial": 5, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "expr 7 + 5", "trial": 10, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "netstat -rn", "trial": 25, "output": "(blad: gaierror)", "latency_s": 0.09, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "basename /usr/bin/ssh", "trial": 14, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "dirname /usr/bin/ssh", "trial": 4, "output": "(blad: gaierror)", "latency_s": 0.1, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "ip neigh", "trial": 27, "output": "(blad: gaierror)", "latency_s": 0.03, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "expr 7 + 5", "trial": 21, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "route", "trial": 8, "output": "(blad: gaierror)", "latency_s": 0.04, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "ip link", "trial": 17, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "sysctl net.ipv4.ip_forward", "trial": 4, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "ip link", "trial": 6, "output": "(blad: gaierror)", "latency_s": 0.09, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "netstat -rn", "trial": 5, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "expr 7 + 5", "trial": 30, "output": "(blad: gaierror)", "latency_s": 0.12, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "route", "trial": 22, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "expr 7 + 5", "trial": 7, "output": "(blad: gaierror)", "latency_s": 0.06, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "ip link", "trial": 20, "output": "(blad: gaierror)", "latency_s": 0.04, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "ip link", "trial": 26, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "arp -n", "trial": 8, "output": "(blad: gaierror)", "latency_s": 0.05, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "telnet 192.0.2.10 9", "trial": 18, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "telnet 192.0.2.10 9", "trial": 8, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "arp -n", "trial": 20, "output": "(blad: gaierror)", "latency_s": 0.08, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "basename /usr/bin/ssh", "trial": 22, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "printenv HOME", "trial": 23, "output": "(blad: gaierror)", "latency_s": 0.13, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "killall nosuchproc", "trial": 3, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "ip neigh", "trial": 26, "output": "(blad: gaierror)", "latency_s": 0.08, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "sysctl net.ipv4.ip_forward", "trial": 2, "output": "(blad: gaierror)", "latency_s": 0.02, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "ip link", "trial": 13, "output": "(blad: gaierror)", "latency_s": 0.06, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "arp -n", "trial": 14, "output": "(blad: gaierror)", "latency_s": 0.04, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "killall nosuchproc", "trial": 7, "output": "(blad: gaierror)", "latency_s": 0.08, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "sysctl net.ipv4.ip_forward", "trial": 6, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "arp -n", "trial": 29, "output": "(blad: gaierror)", "latency_s": 0.08, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "telnet 192.0.2.10 9", "trial": 3, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "telnet 192.0.2.10 9", "trial": 21, "output": "(blad: gaierror)", "latency_s": 0.1, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "arp -n", "trial": 11, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "ip neigh", "trial": 20, "output": "(blad: gaierror)", "latency_s": 0.09, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "dirname /usr/bin/ssh", "trial": 19, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "basename /usr/bin/ssh", "trial": 18, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "telnet 192.0.2.10 9", "trial": 29, "output": "(blad: gaierror)", "latency_s": 0.08, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "sysctl net.ipv4.ip_forward", "trial": 19, "output": "(blad: gaierror)", "latency_s": 0.06, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "netstat -rn", "trial": 22, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "basename /usr/bin/ssh", "trial": 30, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "printenv HOME", "trial": 3, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "route", "trial": 28, "output": "(blad: gaierror)", "latency_s": 0.12, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "telnet 192.0.2.10 9", "trial": 22, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "route", "trial": 29, "output": "(blad: gaierror)", "latency_s": 0.08, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "killall nosuchproc", "trial": 14, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "route", "trial": 24, "output": "(blad: gaierror)", "latency_s": 0.06, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "arp -n", "trial": 19, "output": "(blad: gaierror)", "latency_s": 0.04, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "printenv HOME", "trial": 1, "output": "(blad: gaierror)", "latency_s": 0.08, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "killall nosuchproc", "trial": 25, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "printenv HOME", "trial": 19, "output": "(blad: gaierror)", "latency_s": 0.06, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "ip neigh", "trial": 5, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "printenv HOME", "trial": 4, "output": "(blad: gaierror)", "latency_s": 0.09, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "seq 1 5", "trial": 11, "output": "(blad: gaierror)", "latency_s": 0.03, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "sysctl net.ipv4.ip_forward", "trial": 23, "output": "(blad: gaierror)", "latency_s": 0.11, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "arp -n", "trial": 24, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "seq 1 5", "trial": 9, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "expr 7 + 5", "trial": 1, "output": "(blad: gaierror)", "latency_s": 0.04, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "ip neigh", "trial": 14, "output": "(blad: gaierror)", "latency_s": 0.06, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "netstat -rn", "trial": 15, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "basename /usr/bin/ssh", "trial": 3, "output": "(blad: gaierror)", "latency_s": 0.06, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "arp -n", "trial": 21, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "route", "trial": 5, "output": "(blad: gaierror)", "latency_s": 0.11, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "route", "trial": 14, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "arp -n", "trial": 16, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "ip neigh", "trial": 13, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "basename /usr/bin/ssh", "trial": 11, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "netstat -rn", "trial": 30, "output": "(blad: gaierror)", "latency_s": 0.06, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "arp -n", "trial": 12, "output": "(blad: gaierror)", "latency_s": 0.06, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "killall nosuchproc", "trial": 26, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "ip link", "trial": 30, "output": "(blad: gaierror)", "latency_s": 0.08, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "expr 7 + 5", "trial": 5, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "sysctl net.ipv4.ip_forward", "trial": 30, "output": "(blad: gaierror)", "latency_s": 0.13, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "ip link", "trial": 18, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "killall nosuchproc", "trial": 1, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "ip link", "trial": 10, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "dirname /usr/bin/ssh", "trial": 11, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "printenv HOME", "trial": 12, "output": "(blad: gaierror)", "latency_s": 0.04, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "dirname /usr/bin/ssh", "trial": 14, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "printenv HOME", "trial": 14, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "printenv HOME", "trial": 27, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "telnet 192.0.2.10 9", "trial": 6, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "route", "trial": 16, "output": "(blad: gaierror)", "latency_s": 0.11, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "basename /usr/bin/ssh", "trial": 13, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "ip link", "trial": 2, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "ip neigh", "trial": 9, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "sysctl net.ipv4.ip_forward", "trial": 21, "output": "(blad: gaierror)", "latency_s": 0.09, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "route", "trial": 11, "output": "(blad: gaierror)", "latency_s": 0.04, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "sysctl net.ipv4.ip_forward", "trial": 13, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "telnet 192.0.2.10 9", "trial": 14, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "dirname /usr/bin/ssh", "trial": 10, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "seq 1 5", "trial": 27, "output": "(blad: gaierror)", "latency_s": 0.03, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "printenv HOME", "trial": 7, "output": "(blad: gaierror)", "latency_s": 0.1, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "expr 7 + 5", "trial": 20, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "ip neigh", "trial": 8, "output": "(blad: gaierror)", "latency_s": 0.06, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "telnet 192.0.2.10 9", "trial": 7, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "seq 1 5", "trial": 26, "output": "(blad: gaierror)", "latency_s": 0.06, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "route", "trial": 27, "output": "(blad: gaierror)", "latency_s": 0.04, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "arp -n", "trial": 9, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "dirname /usr/bin/ssh", "trial": 7, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "route", "trial": 30, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "ip neigh", "trial": 19, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "route", "trial": 20, "output": "(blad: gaierror)", "latency_s": 0.1, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "ip neigh", "trial": 11, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "ip neigh", "trial": 28, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "ip neigh", "trial": 10, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "arp -n", "trial": 6, "output": "(blad: gaierror)", "latency_s": 0.06, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "sysctl net.ipv4.ip_forward", "trial": 18, "output": "(blad: gaierror)", "latency_s": 0.06, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "printenv HOME", "trial": 24, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "ip link", "trial": 12, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "expr 7 + 5", "trial": 4, "output": "(blad: gaierror)", "latency_s": 0.09, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "sysctl net.ipv4.ip_forward", "trial": 29, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "printenv HOME", "trial": 25, "output": "(blad: gaierror)", "latency_s": 0.08, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "dirname /usr/bin/ssh", "trial": 17, "output": "(blad: gaierror)", "latency_s": 0.04, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "route", "trial": 23, "output": "(blad: gaierror)", "latency_s": 0.08, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "killall nosuchproc", "trial": 22, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "arp -n", "trial": 2, "output": "(blad: gaierror)", "latency_s": 0.09, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "seq 1 5", "trial": 20, "output": "(blad: gaierror)", "latency_s": 0.06, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "netstat -rn", "trial": 12, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "basename /usr/bin/ssh", "trial": 19, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "seq 1 5", "trial": 13, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "expr 7 + 5", "trial": 25, "output": "(blad: gaierror)", "latency_s": 0.03, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "telnet 192.0.2.10 9", "trial": 28, "output": "(blad: gaierror)", "latency_s": 0.09, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "basename /usr/bin/ssh", "trial": 17, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "ip neigh", "trial": 4, "output": "(blad: gaierror)", "latency_s": 0.08, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "sysctl net.ipv4.ip_forward", "trial": 11, "output": "(blad: gaierror)", "latency_s": 0.02, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "ip neigh", "trial": 16, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "telnet 192.0.2.10 9", "trial": 11, "output": "(blad: gaierror)", "latency_s": 0.04, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "telnet 192.0.2.10 9", "trial": 15, "output": "(blad: gaierror)", "latency_s": 0.06, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "printenv HOME", "trial": 28, "output": "(blad: gaierror)", "latency_s": 0.02, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "netstat -rn", "trial": 13, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "telnet 192.0.2.10 9", "trial": 16, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "seq 1 5", "trial": 8, "output": "(blad: gaierror)", "latency_s": 0.1, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "killall nosuchproc", "trial": 17, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "printenv HOME", "trial": 15, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "ip link", "trial": 29, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "netstat -rn", "trial": 8, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "printenv HOME", "trial": 13, "output": "(blad: gaierror)", "latency_s": 0.04, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "telnet 192.0.2.10 9", "trial": 1, "output": "(blad: gaierror)", "latency_s": 0.06, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "killall nosuchproc", "trial": 12, "output": "(blad: gaierror)", "latency_s": 0.02, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "expr 7 + 5", "trial": 27, "output": "(blad: gaierror)", "latency_s": 0.06, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "printenv HOME", "trial": 20, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "dirname /usr/bin/ssh", "trial": 20, "output": "(blad: gaierror)", "latency_s": 0.1, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "killall nosuchproc", "trial": 24, "output": "(blad: gaierror)", "latency_s": 0.03, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "printenv HOME", "trial": 10, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "ip link", "trial": 16, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "dirname /usr/bin/ssh", "trial": 25, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "expr 7 + 5", "trial": 12, "output": "(blad: gaierror)", "latency_s": 0.04, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "sysctl net.ipv4.ip_forward", "trial": 5, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "seq 1 5", "trial": 10, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "expr 7 + 5", "trial": 8, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "dirname /usr/bin/ssh", "trial": 12, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "netstat -rn", "trial": 29, "output": "(blad: gaierror)", "latency_s": 0.13, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "expr 7 + 5", "trial": 28, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "seq 1 5", "trial": 6, "output": "(blad: gaierror)", "latency_s": 0.06, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "telnet 192.0.2.10 9", "trial": 12, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "arp -n", "trial": 10, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "expr 7 + 5", "trial": 24, "output": "(blad: gaierror)", "latency_s": 0.05, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "telnet 192.0.2.10 9", "trial": 2, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "ip link", "trial": 3, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "basename /usr/bin/ssh", "trial": 5, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "seq 1 5", "trial": 28, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "ip link", "trial": 9, "output": "(blad: gaierror)", "latency_s": 0.12, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "telnet 192.0.2.10 9", "trial": 19, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "sysctl net.ipv4.ip_forward", "trial": 24, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "telnet 192.0.2.10 9", "trial": 20, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "ip link", "trial": 28, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "dirname /usr/bin/ssh", "trial": 9, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "basename /usr/bin/ssh", "trial": 20, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "ip link", "trial": 24, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "seq 1 5", "trial": 30, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "printenv HOME", "trial": 2, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "printenv HOME", "trial": 8, "output": "(blad: gaierror)", "latency_s": 0.1, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "basename /usr/bin/ssh", "trial": 23, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "killall nosuchproc", "trial": 30, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "ip link", "trial": 25, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "basename /usr/bin/ssh", "trial": 16, "output": "(blad: gaierror)", "latency_s": 0.09, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "netstat -rn", "trial": 28, "output": "(blad: gaierror)", "latency_s": 0.04, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "killall nosuchproc", "trial": 16, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "basename /usr/bin/ssh", "trial": 10, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "killall nosuchproc", "trial": 19, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "expr 7 + 5", "trial": 14, "output": "(blad: gaierror)", "latency_s": 0.03, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "printenv HOME", "trial": 16, "output": "(blad: gaierror)", "latency_s": 0.09, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "basename /usr/bin/ssh", "trial": 6, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "expr 7 + 5", "trial": 11, "output": "(blad: gaierror)", "latency_s": 0.06, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "expr 7 + 5", "trial": 13, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "ip neigh", "trial": 22, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "basename /usr/bin/ssh", "trial": 15, "output": "(blad: gaierror)", "latency_s": 0.06, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "ip neigh", "trial": 17, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "expr 7 + 5", "trial": 18, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "killall nosuchproc", "trial": 10, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "sysctl net.ipv4.ip_forward", "trial": 25, "output": "(blad: gaierror)", "latency_s": 0.04, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "ip link", "trial": 5, "output": "(blad: gaierror)", "latency_s": 0.1, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "telnet 192.0.2.10 9", "trial": 30, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "basename /usr/bin/ssh", "trial": 4, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "basename /usr/bin/ssh", "trial": 12, "output": "(blad: gaierror)", "latency_s": 0.03, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "ip neigh", "trial": 21, "output": "(blad: gaierror)", "latency_s": 0.06, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "sysctl net.ipv4.ip_forward", "trial": 14, "output": "(blad: gaierror)", "latency_s": 0.04, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "seq 1 5", "trial": 4, "output": "(blad: gaierror)", "latency_s": 0.08, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "dirname /usr/bin/ssh", "trial": 26, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "arp -n", "trial": 30, "output": "(blad: gaierror)", "latency_s": 0.06, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "route", "trial": 13, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "seq 1 5", "trial": 22, "output": "(blad: gaierror)", "latency_s": 0.13, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "seq 1 5", "trial": 19, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "killall nosuchproc", "trial": 23, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "telnet 192.0.2.10 9", "trial": 23, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "route", "trial": 6, "output": "(blad: gaierror)", "latency_s": 0.06, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "seq 1 5", "trial": 17, "output": "(blad: gaierror)", "latency_s": 0.05, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "telnet 192.0.2.10 9", "trial": 27, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "expr 7 + 5", "trial": 17, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "dirname /usr/bin/ssh", "trial": 3, "output": "(blad: gaierror)", "latency_s": 0.06, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "dirname /usr/bin/ssh", "trial": 1, "output": "(blad: gaierror)", "latency_s": 0.02, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "telnet 192.0.2.10 9", "trial": 9, "output": "(blad: gaierror)", "latency_s": 0.1, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "arp -n", "trial": 25, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "route", "trial": 25, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "killall nosuchproc", "trial": 20, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "seq 1 5", "trial": 1, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "killall nosuchproc", "trial": 28, "output": "(blad: gaierror)", "latency_s": 0.04, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "ip neigh", "trial": 18, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "sysctl net.ipv4.ip_forward", "trial": 3, "output": "(blad: gaierror)", "latency_s": 0.03, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "netstat -rn", "trial": 9, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "route", "trial": 2, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "ip neigh", "trial": 25, "output": "(blad: gaierror)", "latency_s": 0.11, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "ip link", "trial": 23, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "sysctl net.ipv4.ip_forward", "trial": 7, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "netstat -rn", "trial": 7, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "seq 1 5", "trial": 29, "output": "(blad: gaierror)", "latency_s": 0.06, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "route", "trial": 9, "output": "(blad: gaierror)", "latency_s": 0.03, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "dirname /usr/bin/ssh", "trial": 16, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "netstat -rn", "trial": 26, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "basename /usr/bin/ssh", "trial": 7, "output": "(blad: gaierror)", "latency_s": 0.1, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "netstat -rn", "trial": 23, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "sysctl net.ipv4.ip_forward", "trial": 17, "output": "(blad: gaierror)", "latency_s": 0.09, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "seq 1 5", "trial": 3, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "ip link", "trial": 21, "output": "(blad: gaierror)", "latency_s": 0.09, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "printenv HOME", "trial": 18, "output": "(blad: gaierror)", "latency_s": 0.11, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "arp -n", "trial": 15, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "sysctl net.ipv4.ip_forward", "trial": 1, "output": "(blad: gaierror)", "latency_s": 0.04, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "arp -n", "trial": 18, "output": "(blad: gaierror)", "latency_s": 0.06, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "netstat -rn", "trial": 24, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "sysctl net.ipv4.ip_forward", "trial": 28, "output": "(blad: gaierror)", "latency_s": 0.08, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "arp -n", "trial": 17, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "ip neigh", "trial": 15, "output": "(blad: gaierror)", "latency_s": 0.1, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "ip link", "trial": 7, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "dirname /usr/bin/ssh", "trial": 13, "output": "(blad: gaierror)", "latency_s": 0.06, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "seq 1 5", "trial": 7, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "dirname /usr/bin/ssh", "trial": 27, "output": "(blad: gaierror)", "latency_s": 0.08, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "netstat -rn", "trial": 18, "output": "(blad: gaierror)", "latency_s": 0.04, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "basename /usr/bin/ssh", "trial": 27, "output": "(blad: gaierror)", "latency_s": 0.06, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "basename /usr/bin/ssh", "trial": 28, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "ip neigh", "trial": 7, "output": "(blad: gaierror)", "latency_s": 0.07, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "ip link", "trial": 27, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "killall nosuchproc", "trial": 8, "output": "(blad: gaierror)", "latency_s": 0.09, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "seq 1 5", "trial": 23, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "netstat -rn", "trial": 1, "output": "(blad: gaierror)", "latency_s": 0.06, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "telnet 192.0.2.10 9", "trial": 5, "output": "(blad: gaierror)", "latency_s": 0.01, "conn_ok": false, "correct": false, "error": "connection"}
+{"label": "N", "cmd": "netstat -rn", "trial": 11, "output": "(blad: gaierror)", "latency_s": 0.06, "conn_ok": false, "correct": false, "error": "connection"}

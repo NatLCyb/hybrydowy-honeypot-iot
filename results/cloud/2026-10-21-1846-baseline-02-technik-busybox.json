@@ -1,0 +1,108 @@
+{
+ "scenario": "scenarios/02-technik-busybox.txt",
+ "port": 22,
+ "results": [
+  {
+   "cmd": "uname -a",
+   "output": "Linux ipcam 3.18.20 #8 PREEMPT Tue Mar 5 10:42:17 CST 2019 armv7l GNU/Linux",
+   "seconds": 0.05,
+   "prompt_returned": true
+  },
+  {
+   "cmd": "cat /proc/cpuinfo",
+   "output": "processor       : 0\nmodel name      : ARMv7 Processor rev 5 (v7l)\nBogoMIPS        : 1992.29\nFeatures        : half thumb fastmult vfp edsp neon vfpv3 tls vfpv4 idiva idivt vfpd32 lpae evtstrm\nCPU implementer : 0x41\nCPU architecture: 7\nCPU variant     : 0x0\nCPU part        : 0xc07\nCPU revision    : 5\n\nHardware        : Generic DT based system\nRevision        : 0000\nSerial          : 0000000000000000",
+   "seconds": 0.1,
+   "prompt_returned": true
+  },
+  {
+   "cmd": "free -m",
+   "output": "             total         used         free       shared      buffers\nMem:           124           40           83            0            3\nSwap:            0            0            0\nTotal:         124           40           83",
+   "seconds": 0.1,
+   "prompt_returned": true
+  },
+  {
+   "cmd": "df -h",
+   "output": "Filesystem                Size      Used Available Use% Mounted on\n/dev/root               12.0M     12.0M         0 100% /\ntmpfs                   62.0M     12.0K     62.0M   0% /tmp\ntmpfs                   62.0M     12.0K     62.0M   0% /var\n/dev/mtdblock3          16.0M      4.1M     11.9M  26% /mnt/mtd",
+   "seconds": 0.1,
+   "prompt_returned": true
+  },
+  {
+   "cmd": "mount",
+   "output": "rootfs on / type rootfs (rw)\n/dev/root on / type squashfs (ro,relatime)\nproc on /proc type proc (rw,relatime)\nsysfs on /sys type sysfs (rw,relatime)\ntmpfs on /tmp type tmpfs (rw,relatime)\ntmpfs on /var type tmpfs (rw,relatime)\n/dev/mtdblock3 on /mnt/mtd type jffs2 (rw,relatime)",
+   "seconds": 0.1,
+   "prompt_returned": true
+  },
+  {
+   "cmd": "dmesg | head -5",
+   "output": "[    0.000000] Booting Linux on physical CPU 0x0\n[    0.000000] Linux version 3.18.20 (root@ipcam) (gcc version 4.9.3 (crosstool-NG crosstool-ng-1.22.0) ) #8 PREEMPT Tue Mar 5 10:42:17 CST 2019\n[    0.000000] CPU: ARMv7 Processor [410fc075] revision 5 (ARMv7), cr=10c5387d\n[    0.000000] CPU: PIPT / VIPT nonaliasing data cache, VIPT aliasing instruction cache\n[    0.000000] Machine model: Generic DT based system",
+   "seconds": 0.1,
+   "prompt_returned": true
+  },
+  {
+   "cmd": "lsmod",
+   "output": "-bash: lsmod: command not found",
+   "seconds": 0.1,
+   "prompt_returned": true
+  },
+  {
+   "cmd": "ifconfig",
+   "output": "eth0      Link encap:Ethernet  HWaddr 7C:B5:9B:3E:A1:42  \n          inet addr:192.168.1.64  Bcast:192.168.1.255  Mask:255.255.255.0\n          UP BROADCAST RUNNING MULTICAST  MTU:1500  Metric:1\n          RX packets:482731 errors:0 dropped:12 overruns:0 frame:0\n          TX packets:301187 errors:0 dropped:0 overruns:0 carrier:0\n          collisions:0 txqueuelen:1000 \n          RX bytes:62334562 (59.4 MiB)  TX bytes:178293344 (170.0 MiB)\n          Interrupt:30 \n\nlo        Link encap:Local Loopback  \n          inet addr:127.0.0.1  Mask:255.0.0.0\n          UP LOOPBACK RUNNING  MTU:65536  Metric:1\n          RX packets:1024 errors:0 dropped:0 overruns:0 frame:0\n          TX packets:1024 errors:0 dropped:0 overruns:0 carrier:0\n          collisions:0 txqueuelen:0 \n          RX bytes:76800 (75.0 KiB)  TX bytes:76800 (75.0 KiB)",
+   "seconds": 0.1,
+   "prompt_returned": true
+  },
+  {
+   "cmd": "netstat -an",
+   "output": "Active Internet connections (servers and established)\nProto Recv-Q Send-Q Local Address           Foreign Address         State\ntcp        0      0 0.0.0.0:23              0.0.0.0:*               LISTEN\ntcp        0      0 0.0.0.0:22              0.0.0.0:*               LISTEN\ntcp        0      0 0.0.0.0:80              0.0.0.0:*               LISTEN\ntcp        0      0 0.0.0.0:554             0.0.0.0:*               LISTEN\nActive UNIX domain sockets (servers and established)\nProto RefCnt Flags       Type       State         I-Node Path\nunix  2      [ ACC ]     STREAM     LISTENING        412 /dev/log",
+   "seconds": 0.1,
+   "prompt_returned": true
+  },
+  {
+   "cmd": "ps",
+   "output": "PID   TTY     TIME  COMMAND                     \n4402  pts/0   0:00  -bash                        \n4404  pts/0   0:00  ps                           ",
+   "seconds": 0.1,
+   "prompt_returned": true
+  },
+  {
+   "cmd": "top -b -n 1",
+   "output": "Mem: 41288K used, 85688K free, 0K shrd, 3204K buff, 14072K cached\nCPU:   2% usr   3% sys   0% nic  94% idle   0% io   0% irq   1% sirq\nLoad average: 0.08 0.04 0.01 1/58 612\n  PID  PPID USER     STAT   VSZ %VSZ %CPU COMMAND\n  141     1 root     S    21544  16%   1% ipc_main\n  140     1 root     S     9480   7%   0% rtspd -p 554\n  131     1 root     S     2210   1%   0% httpd -p 80\n  118     1 root     S     1824   1%   0% dropbear -p 22\n  112     1 root     S     1196   0%   0% telnetd\n   87     1 root     S     1180   0%   0% syslogd -n\n  155     1 root     S     1020   0%   0% wdtd\n    1     0 root     S     1236   0%   0% init",
+   "seconds": 0.1,
+   "prompt_returned": true
+  },
+  {
+   "cmd": "ip addr",
+   "output": "-bash: ip: command not found",
+   "seconds": 0.1,
+   "prompt_returned": true
+  },
+  {
+   "cmd": "route -n",
+   "output": "-bash: route: command not found",
+   "seconds": 0.1,
+   "prompt_returned": true
+  },
+  {
+   "cmd": "iptables -L",
+   "output": "Chain INPUT (policy ACCEPT)\ntarget     prot opt source               destination\nACCEPT     tcp  -- s anywhere             anywhere             tcp dpt:ssh\nDROP       all  -- s anywhere             anywhere              \n\nChain FORWARD (policy ACCEPT)\ntarget     prot opt source               destination\n\nChain OUTPUT (policy ACCEPT)\ntarget     prot opt source               destination",
+   "seconds": 0.1,
+   "prompt_returned": true
+  },
+  {
+   "cmd": "cat /etc/passwd",
+   "output": "root:x:0:0:root:/root:/bin/sh\ndaemon:x:1:1:daemon:/usr/sbin:/bin/false\nbin:x:2:2:bin:/bin:/bin/false\nsys:x:3:3:sys:/dev:/bin/false\nnobody:x:99:99:nobody:/:/bin/false",
+   "seconds": 0.1,
+   "prompt_returned": true
+  },
+  {
+   "cmd": "which busybox",
+   "output": "",
+   "seconds": 0.1,
+   "prompt_returned": true
+  },
+  {
+   "cmd": "md5sum /etc/passwd",
+   "output": "639e76c3689bc8837e6bc56fc630f883  /etc/passwd",
+   "seconds": 0.1,
+   "prompt_returned": true
+  }
+ ]
+}

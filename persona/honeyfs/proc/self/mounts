@@ -1,0 +1,7 @@
+rootfs / rootfs rw 0 0
+/dev/root / squashfs ro,relatime 0 0
+proc /proc proc rw,relatime 0 0
+sysfs /sys sysfs rw,relatime 0 0
+tmpfs /tmp tmpfs rw,relatime 0 0
+tmpfs /var tmpfs rw,relatime 0 0
+/dev/mtdblock3 /mnt/mtd jffs2 rw,relatime 0 0

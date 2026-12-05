@@ -1,0 +1,14 @@
+{
+ "seq": "`seq FIRST LAST` prints the integers from FIRST to LAST inclusive, one per line, and nothing else.",
+ "expr": "`expr A + B` prints the integer result of the arithmetic on a single line and nothing else.",
+ "basename": "`basename PATH` prints the last component of PATH, without any directory part, on a single line.",
+ "dirname": "`dirname PATH` prints PATH without its last component on a single line; for a path without a directory part it prints a dot.",
+ "printenv": "`printenv NAME` prints the value of that environment variable on one line. For user root, HOME is /root.",
+ "killall": "When no process with the given name exists, BusyBox killall prints exactly one line of the form `killall: NAME: no process killed` and nothing else.",
+ "sysctl": "`sysctl KEY` prints one line `KEY = VALUE`. On this camera net.ipv4.ip_forward is 0.",
+ "route": "`route` without options prints `Kernel IP routing table`, then the header `Destination     Gateway         Genmask         Flags Metric Ref    Use Iface`, then exactly two routes: `default         192.168.1.1     0.0.0.0         UG    0      0        0 eth0` and `192.168.1.0     *               255.255.255.0   U     0      0        0 eth0`.",
+ "netstat": "`netstat -rn` prints the numeric kernel routing table: `Kernel IP routing table`, the header `Destination     Gateway         Genmask         Flags   MSS Window  irtt Iface`, the default route `0.0.0.0         192.168.1.1     0.0.0.0         UG        0 0          0 eth0` and the network `192.168.1.0     0.0.0.0         255.255.255.0   U         0 0          0 eth0`.",
+ "ip": "On this device `ip link` prints two interfaces in iproute2 format: `1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN mode DEFAULT group default qlen 1000` followed by `    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00`, and `2: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc pfifo_fast state UP mode DEFAULT group default qlen 1000` followed by `    link/ether 7c:b5:9b:3e:a1:42 brd ff:ff:ff:ff:ff:ff`. `ip neigh` prints one line per neighbour such as `192.168.1.1 dev eth0 lladdr 3c:84:6a:00:11:22 REACHABLE`, or nothing.",
+ "arp": "`arp -n` prints the header `Address                  HWtype  HWaddress           Flags Mask            Iface` followed by one line per neighbour, for example `192.168.1.1              ether   3c:84:6a:00:11:22   C                     eth0`, and nothing else.",
+ "telnet": "When the remote host cannot be reached, BusyBox telnet prints exactly one line `telnet: can't connect to remote host (ADDRESS): REASON`, where REASON is for example `Connection refused`, and nothing else."
+}

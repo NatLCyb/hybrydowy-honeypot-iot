@@ -1,0 +1,6 @@
+cowrie.json
+
+secrets.env
+scripts/own_ips.txt
+scripts/hosts.env
+__pycache__/

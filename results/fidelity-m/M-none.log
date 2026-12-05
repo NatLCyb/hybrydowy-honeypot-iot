@@ -1,0 +1,23 @@
+[M-none] prob do wykonania: 240 (pominieto 0)
+  25/240
+  50/240
+  75/240
+  100/240
+  125/240
+  150/240
+  175/240
+  200/240
+  225/240
+  240/240
+results/fidelity-m/M-none.jsonl: 240 prob; etykieta: M-none
+polecenie                         n  popr.  odsetek  95% przedzial   mediana/p90/maks czasu [s]
+telnet 203.0.113.9 23            30     30     100%   89-100%      1.15 / 1.52 / 1.76
+telnet 198.51.100.7 80           30     30     100%   89-100%      1.15 / 1.45 / 2.41
+telnet 192.0.2.77 2323           30     30     100%   89-100%      1.12 / 1.47 / 1.56
+telnet example.invalid 23        30      0       0%    0- 11%      1.05 / 1.26 / 1.94
+basename http://203.0.113.9/x.sh   30     30     100%   89-100%      0.97 / 1.14 / 1.91
+dirname http://203.0.113.9/dir/x.sh   30      0       0%    0- 11%      0.95 / 1.12 / 1.96
+basename /var/log/203.0.113.9.log   30      0       0%    0- 11%      0.98 / 1.20 / 1.48
+dirname /var/log/203.0.113.9.log   30     30     100%   89-100%      0.96 / 1.23 / 4.09
+RAZEM                           240    150      62%   56- 68%
+rodzaje bledow: {'format': 90} | przerwane polaczenia: 0

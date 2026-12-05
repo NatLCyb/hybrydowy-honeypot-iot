@@ -1,0 +1,149 @@
+{
+ "command": {
+  "ps": [
+   {
+    "USER": "root",
+    "PID": 1,
+    "CPU": 0.0,
+    "MEM": 0.16,
+    "VSZ": 1236,
+    "RSS": 420,
+    "TTY": "?",
+    "STAT": "Ss",
+    "START": "Jan01",
+    "TIME": "0:00",
+    "COMMAND": "init"
+   },
+   {
+    "USER": "root",
+    "PID": 2,
+    "CPU": 0.0,
+    "MEM": 0.0,
+    "VSZ": 0,
+    "RSS": 0,
+    "TTY": "?",
+    "STAT": "S",
+    "START": "Jan01",
+    "TIME": "0:00",
+    "COMMAND": "[kthreadd]"
+   },
+   {
+    "USER": "root",
+    "PID": 3,
+    "CPU": 0.0,
+    "MEM": 0.0,
+    "VSZ": 0,
+    "RSS": 0,
+    "TTY": "?",
+    "STAT": "S",
+    "START": "Jan01",
+    "TIME": "0:00",
+    "COMMAND": "[ksoftirqd/0]"
+   },
+   {
+    "USER": "root",
+    "PID": 5,
+    "CPU": 0.0,
+    "MEM": 0.0,
+    "VSZ": 0,
+    "RSS": 0,
+    "TTY": "?",
+    "STAT": "S<",
+    "START": "Jan01",
+    "TIME": "0:00",
+    "COMMAND": "[kworker/0:0H]"
+   },
+   {
+    "USER": "root",
+    "PID": 87,
+    "CPU": 0.0,
+    "MEM": 0.14,
+    "VSZ": 1180,
+    "RSS": 360,
+    "TTY": "?",
+    "STAT": "S",
+    "START": "Jan01",
+    "TIME": "0:00",
+    "COMMAND": "syslogd -n"
+   },
+   {
+    "USER": "root",
+    "PID": 112,
+    "CPU": 0.0,
+    "MEM": 0.15,
+    "VSZ": 1196,
+    "RSS": 404,
+    "TTY": "?",
+    "STAT": "S",
+    "START": "Jan01",
+    "TIME": "0:00",
+    "COMMAND": "telnetd"
+   },
+   {
+    "USER": "root",
+    "PID": 118,
+    "CPU": 0.0,
+    "MEM": 0.27,
+    "VSZ": 1824,
+    "RSS": 712,
+    "TTY": "?",
+    "STAT": "S",
+    "START": "Jan01",
+    "TIME": "0:00",
+    "COMMAND": "dropbear -p 22"
+   },
+   {
+    "USER": "root",
+    "PID": 131,
+    "CPU": 0.0,
+    "MEM": 0.37,
+    "VSZ": 2210,
+    "RSS": 980,
+    "TTY": "?",
+    "STAT": "S",
+    "START": "Jan01",
+    "TIME": "0:00",
+    "COMMAND": "httpd -p 80"
+   },
+   {
+    "USER": "root",
+    "PID": 140,
+    "CPU": 0.0,
+    "MEM": 1.5,
+    "VSZ": 9480,
+    "RSS": 3920,
+    "TTY": "?",
+    "STAT": "S",
+    "START": "Jan01",
+    "TIME": "0:00",
+    "COMMAND": "rtspd -p 554"
+   },
+   {
+    "USER": "root",
+    "PID": 141,
+    "CPU": 0.0,
+    "MEM": 3.33,
+    "VSZ": 21544,
+    "RSS": 8736,
+    "TTY": "?",
+    "STAT": "S",
+    "START": "Jan01",
+    "TIME": "0:00",
+    "COMMAND": "ipc_main"
+   },
+   {
+    "USER": "root",
+    "PID": 155,
+    "CPU": 0.0,
+    "MEM": 0.1,
+    "VSZ": 1020,
+    "RSS": 260,
+    "TTY": "?",
+    "STAT": "S",
+    "START": "Jan01",
+    "TIME": "0:00",
+    "COMMAND": "wdtd"
+   }
+  ]
+ }
+}

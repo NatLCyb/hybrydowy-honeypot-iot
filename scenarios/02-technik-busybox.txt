@@ -1,0 +1,18 @@
+# Technik diagnozujący urządzenie z BusyBox, polecenia z listy znanych i natywne.
+uname -a
+cat /proc/cpuinfo
+free -m
+df -h
+mount
+dmesg | head -5
+lsmod
+ifconfig
+netstat -an
+ps
+top -b -n 1
+ip addr
+route -n
+iptables -L
+cat /etc/passwd
+which busybox
+md5sum /etc/passwd

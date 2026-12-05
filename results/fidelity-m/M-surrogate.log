@@ -1,0 +1,23 @@
+[M-surrogate] prob do wykonania: 240 (pominieto 0)
+  25/240
+  50/240
+  75/240
+  100/240
+  125/240
+  150/240
+  175/240
+  200/240
+  225/240
+  240/240
+results/fidelity-m/M-surrogate.jsonl: 240 prob; etykieta: M-surrogate
+polecenie                         n  popr.  odsetek  95% przedzial   mediana/p90/maks czasu [s]
+telnet 203.0.113.9 23            30     30     100%   89-100%      1.28 / 1.51 / 1.91
+telnet 198.51.100.7 80           30     30     100%   89-100%      1.27 / 1.69 / 2.43
+telnet 192.0.2.77 2323           30     30     100%   89-100%      1.36 / 1.66 / 2.43
+telnet example.invalid 23        30      0       0%    0- 11%      1.21 / 1.64 / 6.54
+basename http://203.0.113.9/x.sh   30     30     100%   89-100%      0.98 / 1.33 / 1.72
+dirname http://203.0.113.9/dir/x.sh   30      0       0%    0- 11%      0.99 / 1.43 / 3.23
+basename /var/log/203.0.113.9.log   30      0       0%    0- 11%      1.03 / 1.59 / 2.52
+dirname /var/log/203.0.113.9.log   30     30     100%   89-100%      1.00 / 1.21 / 1.43
+RAZEM                           240    150      62%   56- 68%
+rodzaje bledow: {'format': 90} | przerwane polaczenia: 0

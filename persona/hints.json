@@ -1,0 +1,5 @@
+{
+ "ip": "Exact output formats of the ip command on this device. `ip route get ADDR` prints exactly two lines: `ADDR via 192.168.1.1 dev eth0  src 192.168.1.64` and `    cache`. `ip route` prints `default via 192.168.1.1 dev eth0` and `192.168.1.0/24 dev eth0  src 192.168.1.64`.",
+ "route": "`route -n` prints the header `Kernel IP routing table` and the columns `Destination Gateway Genmask Flags Metric Ref Use Iface`, with the default route 0.0.0.0 via 192.168.1.1 (flags UG) and the network 192.168.1.0 mask 255.255.255.0 (flags U), both on eth0.",
+ "lsmod": "`lsmod` prints the header `Module                  Size  Used by` followed by exactly these modules, one per line: osal, sys_drv, vi_drv, isp_drv, venc_drv, sensor_drv."
+}

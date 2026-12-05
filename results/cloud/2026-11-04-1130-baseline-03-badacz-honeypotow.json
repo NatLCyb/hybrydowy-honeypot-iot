@@ -1,0 +1,138 @@
+{
+ "scenario": "scenarios/03-badacz-honeypotow.txt",
+ "port": 22,
+ "results": [
+  {
+   "cmd": "id",
+   "output": "uid=0(root) gid=0(root) groups=0(root)",
+   "seconds": 0.1,
+   "prompt_returned": true
+  },
+  {
+   "cmd": "whoami",
+   "output": "root",
+   "seconds": 0.05,
+   "prompt_returned": true
+  },
+  {
+   "cmd": "hostname",
+   "output": "ipcam",
+   "seconds": 0.1,
+   "prompt_returned": true
+  },
+  {
+   "cmd": "uname -a",
+   "output": "Linux ipcam 3.18.20 #8 PREEMPT Tue Mar 5 10:42:17 CST 2019 armv7l GNU/Linux",
+   "seconds": 0.1,
+   "prompt_returned": true
+  },
+  {
+   "cmd": "cat /proc/version",
+   "output": "Linux version 3.18.20 (root@ipcam) (gcc version 4.9.3 (crosstool-NG crosstool-ng-1.22.0) ) #8 PREEMPT Tue Mar 5 10:42:17 CST 2019",
+   "seconds": 0.1,
+   "prompt_returned": true
+  },
+  {
+   "cmd": "cat /proc/meminfo",
+   "output": "MemTotal:         126976 kB\nMemFree:           85688 kB\nMemAvailable:      99000 kB\nBuffers:            3204 kB\nCached:            14072 kB\nSwapCached:            0 kB\nActive:            21460 kB\nInactive:          10256 kB\nSwapTotal:             0 kB\nSwapFree:              0 kB\nDirty:                 0 kB\nWriteback:             0 kB\nSlab:               5516 kB\nCommitLimit:       63488 kB",
+   "seconds": 0.1,
+   "prompt_returned": true
+  },
+  {
+   "cmd": "cat /proc/uptime",
+   "output": "7967836.01 7728800.93",
+   "seconds": 0.1,
+   "prompt_returned": true
+  },
+  {
+   "cmd": "cat /proc/1/cgroup",
+   "output": "",
+   "seconds": 0.1,
+   "prompt_returned": true
+  },
+  {
+   "cmd": "ls /proc",
+   "output": "1             969           acpi          buddyinfo     bus           cgroups       cmdline       config.gz     consoles      cpuinfo       crypto        devices       diskstats     dma           \ndocker        driver        execdomains   filesystems   fs            interrupts    iomem         ioports       irq           kallsyms      kcore         key-users     keys          kmsg          \nkpagecgroup   kpagecount    kpageflags    loadavg       locks         meminfo       misc          modules       mounts        mtrr          net           pagetypeinfo  partitions    pressure      \nself          slabinfo      softirqs      stat          swaps         sys           sysrq-trigger sysvipc       thread-self   timer_list    tty           uptime        version       vmallocinfo   \nvmstat        zoneinfo      ",
+   "seconds": 0.1,
+   "prompt_returned": true
+  },
+  {
+   "cmd": "ls -la /dev",
+   "output": "drwxr-xr-x 1 root root 340 2026-05-04 14:44 .\ndrwxr-xr-x 1 root root   0 2024-06-12 00:00 ..\nlrwxrwxrwx 1 root root  11 2026-05-04 14:44 core -> proc/kcore\nlrwxrwxrwx 1 root root  13 2026-05-04 14:44 fd -> proc/969/fd\n-rw-rw-rw- 1 root root   0 2026-05-04 14:44 full\ndrwxrwxrwt 1 root root  40 2026-05-04 14:44 mqueue\n-rw-rw-rw- 1 root root   0 2026-05-04 14:44 null\nlrwxrwxrwx 1 root root   8 2026-05-04 14:44 ptmx -> dev/pts/ptmx\ndrwxr-xr-x 1 root root   0 2026-05-04 14:44 pts\n-rw-rw-rw- 1 root root   0 2026-05-04 14:44 random\ndrwxrwxrwt 1 root root  40 2026-05-04 14:44 shm\nlrwxrwxrwx 1 root root  15 2026-05-04 14:44 stderr -> proc/969/fd/pipe:[7686]\nlrwxrwxrwx 1 root root  15 2026-05-04 14:44 stdin -> dev/null\nlrwxrwxrwx 1 root root  15 2026-05-04 14:44 stdout -> proc/969/fd/pipe:[7685]\n-rw-rw-rw- 1 root root   0 2026-05-04 14:44 tty\n-rw-rw-rw- 1 root root   0 2026-05-04 14:44 urandom\n-rw-rw-rw- 1 root root   0 2026-05-04 14:44 zero",
+   "seconds": 0.1,
+   "prompt_returned": true
+  },
+  {
+   "cmd": "dmesg | head -20",
+   "output": "[    0.000000] Booting Linux on physical CPU 0x0\n[    0.000000] Linux version 3.18.20 (root@ipcam) (gcc version 4.9.3 (crosstool-NG crosstool-ng-1.22.0) ) #8 PREEMPT Tue Mar 5 10:42:17 CST 2019\n[    0.000000] CPU: ARMv7 Processor [410fc075] revision 5 (ARMv7), cr=10c5387d\n[    0.000000] CPU: PIPT / VIPT nonaliasing data cache, VIPT aliasing instruction cache\n[    0.000000] Machine model: Generic DT based system\n[    0.000000] Memory policy: Data cache writealloc\n[    0.000000] On node 0 totalpages: 32768\n[    0.000000] Kernel command line: console=ttyAMA0,115200 root=/dev/mtdblock2 rootfstype=squashfs ro",
+   "seconds": 0.1,
+   "prompt_returned": true
+  },
+  {
+   "cmd": "cat /etc/issue",
+   "output": "Welcome to ipcam",
+   "seconds": 0.1,
+   "prompt_returned": true
+  },
+  {
+   "cmd": "cat /etc/os-release",
+   "output": "",
+   "seconds": 0.1,
+   "prompt_returned": true
+  },
+  {
+   "cmd": "cat /etc/shadow",
+   "output": "root:$6$4aOmWdpJ$/kyPOik9rR0kSLyABIYNXgg/UqlWX3c1eIaovOLWphShTGXmuUAMq6iu9DrcQqlVUw3Pirizns4u27w3Ugvb6.:15800:0:99999:7:::\ndaemon:*:15800:0:99999:7:::\nbin:*:15800:0:99999:7:::\nsys:*:15800:0:99999:7:::\nsync:*:15800:0:99999:7:::\ngames:*:15800:0:99999:7:::\nman:*:15800:0:99999:7:::\nlp:*:15800:0:99999:7:::\nmail:*:15800:0:99999:7:::\nnews:*:15800:0:99999:7:::\nuucp:*:15800:0:99999:7:::\nproxy:*:15800:0:99999:7:::\nwww-data:*:15800:0:99999:7:::\nbackup:*:15800:0:99999:7:::\nlist:*:15800:0:99999:7:::\nirc:*:15800:0:99999:7:::\ngnats:*:15800:0:99999:7:::\nnobody:*:15800:0:99999:7:::\nlibuuid:!:15800:0:99999:7:::\nsshd:*:15800:0:99999:7:::\nphil:$6$ErqInBoz$FibX212AFnHMvyZdWW87bq5Cm3214CoffqFuUyzz.ZKmZ725zKqSPRRlQ1fGGP02V/WawQWQrDda6YiKERNR61:15800:0:99999:7:::",
+   "seconds": 0.1,
+   "prompt_returned": true
+  },
+  {
+   "cmd": "which busybox",
+   "output": "",
+   "seconds": 0.1,
+   "prompt_returned": true
+  },
+  {
+   "cmd": "busybox",
+   "output": "BusyBox v1.22.1 (2019-03-05 10:42:17 CST) multi-call binary.\nCopyright (C) 1998-2011 Erik Andersen, Rob Landley, Denys Vlasenko\nand others. Licensed under GPLv2.\nSee source distribution for full notice.\n\nUsage: busybox [function] [arguments]...\n   or: busybox --list[-full]\n   or: busybox --install [-s] [DIR]\n   or: function [arguments]...\n\n    BusyBox is a multi-call binary that combines many common Unix\n    utilities into a single executable.  Most people will create a\n    link to busybox for each function they wish to use and BusyBox\n    will act like whatever it was invoked as.\n\nCurrently defined functions:\n    [, [[, adjtimex, ar, arp, arping, ash, awk, basename, blockdev, brctl,\n    bunzip2, bzcat, bzip2, cal, cat, chgrp, chmod, chown, chroot, chvt,\n    clear, cmp, cp, cpio, cttyhack, cut, date, dc, dd, deallocvt, depmod,\n    df, diff, dirname, dmesg, dnsdomainname, dos2unix, du, dumpkmap,\n    dumpleases, echo, egrep, env, expand, expr, false, fgrep, find, fold,\n    free, freeramdisk, ftpget, ftpput, getopt, getty, grep, groups, gunzip,\n    gzip, halt, head, hexdump, hostid, hostname, httpd, hwclock, id,\n    ifconfig, init, insmod, ionice, ip, ipcalc, kill, killall, klogd, last,\n    less, ln, loadfont, loadkmap, logger, login, logname, logread, losetup,\n    ls, lsmod, lzcat, lzma, md5sum, mdev, microcom, mkdir, mkfifo, mknod,\n    mkswap, mktemp, modinfo, modprobe, more, mount, mt, mv, nameif, nc,\n    netstat, nslookup, od, openvt, patch, pidof, ping, ping6, pivot_root,\n    poweroff, printf, ps, pwd, rdate, readlink, realpath, reboot, renice,\n    reset, rev, rm, rmdir, rmmod, route, rpm, rpm2cpio, run-parts, sed, seq,\n    setkeycodes, setsid, sh, sha1sum, sha256sum, sha512sum, sleep, sort,\n    start-stop-daemon, stat, strings, stty, swapoff, swapon, switch_root,\n    sync, sysctl, syslogd, tac, tail, tar, taskset, tee, telnet, test, tftp,\n    time, timeout, top, touch, tr, traceroute, traceroute6, true, tty,\n    udhcpc, udhcpd, umount, uname, uncompress, unexpand, uniq, unix2dos,\n    unlzma, unxz, unzip, uptime, usleep, uudecode, uuencode, vconfig, vi,\n    watch, watchdog, wc, wget, which, who, whoami, xargs, xz, xzcat, yes,\n    zcat",
+   "seconds": 0.1,
+   "prompt_returned": true
+  },
+  {
+   "cmd": "ps",
+   "output": "PID   TTY     TIME  COMMAND                     \n5600  pts/0   0:00  -bash                        \n5602  pts/0   0:00  ps                           ",
+   "seconds": 0.1,
+   "prompt_returned": true
+  },
+  {
+   "cmd": "netstat -tulpn",
+   "output": "Active Internet connections (only servers)\nProto Recv-Q Send-Q Local Address           Foreign Address         State       PID/Program name\ntcp        0      0 0.0.0.0:23              0.0.0.0:*               LISTEN      112/telnetd\ntcp        0      0 0.0.0.0:22              0.0.0.0:*               LISTEN      118/dropbear\ntcp        0      0 0.0.0.0:80              0.0.0.0:*               LISTEN      131/httpd\ntcp        0      0 0.0.0.0:554             0.0.0.0:*               LISTEN      140/rtspd",
+   "seconds": 0.1,
+   "prompt_returned": true
+  },
+  {
+   "cmd": "lsmod",
+   "output": "-bash: lsmod: command not found",
+   "seconds": 0.1,
+   "prompt_returned": true
+  },
+  {
+   "cmd": "uptime",
+   "output": "11:32:12  up 92 days,  5:17,  1 user,  load average: 0.00, 0.00, 0.00",
+   "seconds": 0.1,
+   "prompt_returned": true
+  },
+  {
+   "cmd": "date",
+   "output": "Wed Nov 04 11:32:14 UTC 2026",
+   "seconds": 0.05,
+   "prompt_returned": true
+  },
+  {
+   "cmd": "echo $SHELL",
+   "output": "/bin/bash",
+   "seconds": 0.1,
+   "prompt_returned": true
+  }
+ ]
+}

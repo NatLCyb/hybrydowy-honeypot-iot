@@ -1,0 +1,6 @@
+echo "admin:SuperSecret123" > /tmp/notatka
+ip route get 198.51.100.23
+nslookup przyklad.invalid
+lsmod
+ip addr
+route -n
