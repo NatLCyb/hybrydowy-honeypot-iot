@@ -28,7 +28,7 @@ Honeypot działa na Cowrie 3.1.2 i ma dwa warianty. Różnią się tylko tym, ż
    docker build -f docker/Dockerfile -t cowrie-local .
    ```
    Plik `_version.py` tworzy zwykle `pip install -e .`. Bez niego Cowrie w obrazie nie startuje i zgłasza `Unknown command: cowrie`.
-2. Klucz API: w katalogu repozytorium utwórz poleceniem `nano secrets.env` plik z linią `COWRIE_LLM_API_KEY=` i po znaku `=` wklej klucz. Wzór jest w `secrets.env.example`.
+2. Klucz API: w katalogu repozytorium wykonaj `cp secrets.env.example secrets.env` i `nano secrets.env`, a w otwartym pliku po znaku `=` wklej klucz.
 3. Laboratorium: `scripts/lab-up.sh`, potem `scripts/lab-check.sh`. Z `LAB_FID=1` powstają też kontenery warunków testu wierności.
 4. Test wierności: `scripts/fidelity.py` (zbiór T) i `scripts/fidelity_m.py` (zbiór M), zestawienia przez `scripts/analyze_fid.py` i `scripts/analyze_m.py`.
 5. Agent LLM: `scripts/agent.py batch`, potem `scripts/agent-join.py` i `scripts/agent-analysis.py`.
