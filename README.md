@@ -19,14 +19,16 @@ Honeypot działa na Cowrie 3.1.2 i ma dwa warianty. Różnią się tylko tym, ż
 
 ## Odtworzenie
 
-1. Obraz honeypota:
+1. Obraz honeypota, z katalogu, w którym leży klon tego repozytorium:
    ```bash
    git clone https://github.com/cowrie/cowrie && cd cowrie
    git checkout df88a5b8718d30ad665e59e6ac9c4c919e6e9940
-   git apply ../patches/hybrid-vs-upstream.patch
+   git apply ../hybrydowy-honeypot-iot/patches/hybrid-vs-upstream.patch
+   cp ../hybrydowy-honeypot-iot/patches/_version.py src/cowrie/
    docker build -f docker/Dockerfile -t cowrie-local .
    ```
-2. Klucz API: skopiuj `secrets.env.example` jako `secrets.env` i wpisz klucz.
+   Plik `_version.py` tworzy zwykle `pip install -e .`. Bez niego Cowrie w obrazie nie startuje i zgłasza `Unknown command: cowrie`.
+2. Klucz API: w katalogu repozytorium utwórz poleceniem `nano secrets.env` plik z linią `COWRIE_LLM_API_KEY=` i po znaku `=` wklej klucz. Wzór jest w `secrets.env.example`.
 3. Laboratorium: `scripts/lab-up.sh`, potem `scripts/lab-check.sh`. Z `LAB_FID=1` powstają też kontenery warunków testu wierności.
 4. Test wierności: `scripts/fidelity.py` (zbiór T) i `scripts/fidelity_m.py` (zbiór M), zestawienia przez `scripts/analyze_fid.py` i `scripts/analyze_m.py`.
 5. Agent LLM: `scripts/agent.py batch`, potem `scripts/agent-join.py` i `scripts/agent-analysis.py`.
