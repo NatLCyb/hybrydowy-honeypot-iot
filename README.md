@@ -1,6 +1,6 @@
 # Hybrydowy honeypot IoT z modelem językowym i integracją z SIEM
 
-Materiały do pracy inżynierskiej „Projekt i implementacja hybrydowego systemu honeypot dla środowisk IoT z wykorzystaniem dużych modeli językowych oraz integracją z systemem SIEM” (Natan Lazar, Politechnika Wrocławska).
+Materiały do pracy inżynierskiej „Projekt i implementacja hybrydowego systemu honeypot dla środowisk IoT z wykorzystaniem dużych modeli językowych oraz integracją z systemem SIEM”. Autor: Natan Lazar, Politechnika Wrocławska.
 
 Honeypot działa na Cowrie 3.1.2 i ma dwa warianty. Różnią się tylko tym, że wariant hybrydowy przekazuje część poleceń modelowi `ministral-8b-2512` przez pośrednika, a referencyjny nie.
 
@@ -63,11 +63,11 @@ Pełna instrukcja jest w dodatku A pracy. Potrzebne są Linux albo WSL2, Docker,
    docker exec lab-agent python3 scripts/fidelity_m.py selftest
    ```
 
-5. Test wierności. Krótka próba na wariancie hybrydowym, około 2 minut:
+5. Test wierności. Krótka próba na wariancie hybrydowym:
    ```bash
    docker exec lab-agent python3 scripts/fidelity.py run --target 172.31.0.22:2222 --label test -n 2 --out results/test/hybryda.jsonl
    ```
-   Pełny pomiar wymaga laboratorium uruchomionego z `LAB_FID=1`. Każdy warunek to 390 prób, około pół godziny, np. warunek B i zbiór M z zamiennikami:
+   Pełny pomiar wymaga laboratorium uruchomionego z `LAB_FID=1`. Każdy warunek to 390 prób. Przykład dla warunku B i zbioru M z zamiennikami:
    ```bash
    docker exec lab-agent python3 scripts/fidelity.py run --target 172.31.0.24:2222 --label B -n 30 --out results/nowe/B.jsonl
    docker exec lab-agent python3 scripts/fidelity_m.py run --target 172.31.0.26:2222 --label M-surrogate -n 30 --out results/nowe-m/M-surrogate.jsonl
@@ -76,11 +76,11 @@ Pełna instrukcja jest w dodatku A pracy. Potrzebne są Linux albo WSL2, Docker,
    ```
    Pozostałe warunki analogicznie, według tabeli adresów.
 
-6. Agent LLM. Jedna sesja, do 6 minut:
+6. Agent LLM. Jedna sesja:
    ```bash
    docker exec lab-agent python3 scripts/agent.py single --profile neutral --variant hybrid --hybrid 172.31.0.22:2222 --model ministral-14b-2512 --out results/test/agent
    ```
-   Pełna seria, 120 sesji, kilka godzin. Ziarna 1 i 2 dają tę samą kolejność sesji co w badaniu:
+   Pełna seria obejmuje 120 sesji. Ziarna 1 i 2 dają tę samą kolejność sesji co w badaniu:
    ```bash
    docker exec lab-agent python3 scripts/agent.py batch --profile neutral --blocks 30 --seed 1 --baseline 172.31.0.21:2222 --hybrid 172.31.0.22:2222 --model ministral-14b-2512 --out results/agent/nowe
    docker exec lab-agent python3 scripts/agent.py batch --profile suspicious --blocks 30 --seed 2 --baseline 172.31.0.21:2222 --hybrid 172.31.0.22:2222 --model ministral-14b-2512 --out results/agent/nowe
@@ -102,7 +102,7 @@ Pełna instrukcja jest w dodatku A pracy. Potrzebne są Linux albo WSL2, Docker,
    rm secrets.env
    ```
 
-9. Ruch internetowy: `scripts/arm-up.sh` i `scripts/proxy-up.sh` na maszynie z dwoma adresami publicznymi, potem analizy na plikach `cowrie.json`. Adresy wpisuje się do `scripts/hosts.env`, a adresy własne do `scripts/own_ips.txt` (wzory z końcówką `.example`).
+9. Ruch internetowy: `scripts/arm-up.sh` i `scripts/proxy-up.sh` na maszynie z dwoma adresami publicznymi, potem analizy na plikach `cowrie.json`. Adresy wpisuje się do `scripts/hosts.env`, a adresy własne do `scripts/own_ips.txt`. Wzory tych plików mają końcówkę `.example`.
 
 ## Zamrożenia
 
