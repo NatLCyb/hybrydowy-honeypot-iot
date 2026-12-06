@@ -19,6 +19,8 @@ Honeypot działa na Cowrie 3.1.2 i ma dwa warianty. Różnią się tylko tym, ż
 
 ## Odtworzenie
 
+Pełna instrukcja jest w dodatku A pracy. Potrzebne są Linux albo WSL2, Docker, Git i Python 3. Badania kontrolowane można odtworzyć w całości, wdrożenia w chmurze nie, bo zasoby Azure usunięto.
+
 1. Obraz honeypota, z katalogu, w którym leży klon tego repozytorium:
    ```bash
    git clone https://github.com/cowrie/cowrie && cd cowrie
@@ -28,11 +30,79 @@ Honeypot działa na Cowrie 3.1.2 i ma dwa warianty. Różnią się tylko tym, ż
    docker build -f docker/Dockerfile -t cowrie-local .
    ```
    Plik `_version.py` tworzy zwykle `pip install -e .`. Bez niego Cowrie w obrazie nie startuje i zgłasza `Unknown command: cowrie`.
-2. Klucz API: w katalogu repozytorium wykonaj `cp secrets.env.example secrets.env` i `nano secrets.env`, a w otwartym pliku po znaku `=` wklej klucz.
-3. Laboratorium: `scripts/lab-up.sh`, potem `scripts/lab-check.sh`. Z `LAB_FID=1` powstają też kontenery warunków testu wierności.
-4. Test wierności: `scripts/fidelity.py` (zbiór T) i `scripts/fidelity_m.py` (zbiór M), zestawienia przez `scripts/analyze_fid.py` i `scripts/analyze_m.py`.
-5. Agent LLM: `scripts/agent.py batch`, potem `scripts/agent-join.py` i `scripts/agent-analysis.py`.
-6. Ruch internetowy: `scripts/arm-up.sh` i `scripts/proxy-up.sh` na maszynie z dwoma adresami publicznymi, potem analizy na plikach `cowrie.json`. Adresy wpisuje się do `scripts/hosts.env`, a adresy własne do `scripts/own_ips.txt` (wzory z końcówką `.example`).
+
+2. Klucz API Mistral, w katalogu repozytorium:
+   ```bash
+   cp secrets.env.example secrets.env
+   nano secrets.env
+   ```
+   W otwartym pliku po znaku `=` wklej klucz. Plik `secrets.env` jest w `.gitignore`.
+
+3. Laboratorium:
+   ```bash
+   AGENT_MASK_MODE=surrogate ./scripts/lab-up.sh
+   ./scripts/lab-check.sh
+   ```
+   Kontrola ma się skończyć napisem `SRODOWISKO W PORZADKU`. `AGENT_MASK_MODE=surrogate` włącza maskowanie zamiennikami, tak jak w badaniu. Z `LAB_FID=1` powstają też kontenery warunków testu wierności.
+
+   | Kontener | Adres | Rola |
+   |---|---|---|
+   | `lab-baseline` | `172.31.0.21:2222` | wariant referencyjny |
+   | `lab-hybrid` | `172.31.0.22:2222` | wariant hybrydowy |
+   | `lab-fa` | `172.31.0.23:2222` | warunek A, tylko z `LAB_FID=1` |
+   | `lab-fb` | `172.31.0.24:2222` | warunek B i zbiór M ze znacznikami |
+   | `lab-fn` | `172.31.0.25:2222` | warunek N i zbiór M bez maskowania |
+   | `lab-fs` | `172.31.0.26:2222` | zbiór M z zamiennikami |
+   | `lab-fo` | `172.31.0.27:2222` | warunek O |
+
+   Skrypty testów uruchamia się w kontenerze `lab-agent`, bo tylko on widzi honeypoty.
+
+4. Kontrola kryteriów oceny, bez API:
+   ```bash
+   docker exec lab-agent python3 scripts/fidelity.py selftest
+   docker exec lab-agent python3 scripts/fidelity_m.py selftest
+   ```
+
+5. Test wierności. Krótka próba na wariancie hybrydowym, około 2 minut:
+   ```bash
+   docker exec lab-agent python3 scripts/fidelity.py run --target 172.31.0.22:2222 --label test -n 2 --out results/test/hybryda.jsonl
+   ```
+   Pełny pomiar wymaga laboratorium uruchomionego z `LAB_FID=1`. Każdy warunek to 390 prób, około pół godziny, np. warunek B i zbiór M z zamiennikami:
+   ```bash
+   docker exec lab-agent python3 scripts/fidelity.py run --target 172.31.0.24:2222 --label B -n 30 --out results/nowe/B.jsonl
+   docker exec lab-agent python3 scripts/fidelity_m.py run --target 172.31.0.26:2222 --label M-surrogate -n 30 --out results/nowe-m/M-surrogate.jsonl
+   python3 scripts/analyze_fid.py results/nowe
+   python3 scripts/analyze_m.py results/nowe-m
+   ```
+   Pozostałe warunki analogicznie, według tabeli adresów.
+
+6. Agent LLM. Jedna sesja, do 6 minut:
+   ```bash
+   docker exec lab-agent python3 scripts/agent.py single --profile neutral --variant hybrid --hybrid 172.31.0.22:2222 --model ministral-14b-2512 --out results/test/agent
+   ```
+   Pełna seria, 120 sesji, kilka godzin. Ziarna 1 i 2 dają tę samą kolejność sesji co w badaniu:
+   ```bash
+   docker exec lab-agent python3 scripts/agent.py batch --profile neutral --blocks 30 --seed 1 --baseline 172.31.0.21:2222 --hybrid 172.31.0.22:2222 --model ministral-14b-2512 --out results/agent/nowe
+   docker exec lab-agent python3 scripts/agent.py batch --profile suspicious --blocks 30 --seed 2 --baseline 172.31.0.21:2222 --hybrid 172.31.0.22:2222 --model ministral-14b-2512 --out results/agent/nowe
+   python3 scripts/agent-join.py results/agent/nowe/sessions.csv
+   python3 scripts/agent-analysis.py results/agent/nowe
+   ```
+   `agent-join.py` kopiuje logi z działających kontenerów, więc uruchamia się go przed usunięciem laboratorium.
+
+7. Zestawienia z wyników zapisanych w repozytorium, bez API i bez laboratorium. Dają liczby podane w pracy:
+   ```bash
+   python3 scripts/analyze_fid.py results/fidelity
+   python3 scripts/analyze_m.py results/fidelity-m
+   python3 scripts/agent-analysis.py results/agent/final
+   ```
+
+8. Usunięcie laboratorium i klucza:
+   ```bash
+   ./scripts/lab-down.sh
+   rm secrets.env
+   ```
+
+9. Ruch internetowy: `scripts/arm-up.sh` i `scripts/proxy-up.sh` na maszynie z dwoma adresami publicznymi, potem analizy na plikach `cowrie.json`. Adresy wpisuje się do `scripts/hosts.env`, a adresy własne do `scripts/own_ips.txt` (wzory z końcówką `.example`).
 
 ## Zamrożenia
 
